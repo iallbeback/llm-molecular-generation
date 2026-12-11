@@ -1,6 +1,6 @@
 # LLM Molecular Generation: Benchmark & Hallucination Detection
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/YOUR_USERNAME/llm-molecular-generation/blob/main/molecular_generation_hw.ipynb)
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/iallbeback/llm-molecular-generation/blob/main/molecular_generation_hw.ipynb)
 
 Мини-исследование качества генерации химических молекул (в представлении **SMILES**) большими языковыми моделями (LLM) разных провайдеров. В проекте реализованы метрики синтаксической валидности, уникальности, структурного разнообразия (**Internal Diversity / Tanimoto**) и **4-уровневый детектор химических галлюцинаций** на базе `RDKit`, `SMARTS` и `PubChem REST API`.
 
